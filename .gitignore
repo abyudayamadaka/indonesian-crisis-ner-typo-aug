@@ -1,0 +1,10 @@
+data/
+checkpoints/
+*.zip
+*.pt
+*.bin
+*.safetensors
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

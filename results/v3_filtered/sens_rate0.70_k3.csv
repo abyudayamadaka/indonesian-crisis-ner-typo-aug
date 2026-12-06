@@ -1,0 +1,4 @@
+corruption_rate,k_copies,seed,val_macro_f1,Clean_macro_f1,Clean_EVE_f1,Clean_LOC_f1,Clean_ORG_f1,Noisy400_macro_f1,Noisy400_EVE_f1,Noisy400_LOC_f1,Noisy400_ORG_f1,NoisyClean_macro_f1,NoisyClean_EVE_f1,NoisyClean_LOC_f1,NoisyClean_ORG_f1
+0.7,3,42,82.6,78.63,92.81,83.15,59.93,51.43,78.75,45.35,30.19,51.03,78.74,44.7,29.67
+0.7,3,123,82.31,79.2,93.63,84.17,59.81,53.3,78.22,48.2,33.49,53.01,78.42,47.59,33.01
+0.7,3,456,82.64,79.99,94.86,83.62,61.49,53.86,78.14,49.02,34.42,53.69,78.34,48.76,33.96

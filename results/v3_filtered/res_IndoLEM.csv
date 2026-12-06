@@ -1,0 +1,7 @@
+backbone,condition,seed,val_macro_f1,Clean_macro_f1,Clean_EVE_f1,Clean_LOC_f1,Clean_ORG_f1,Noisy400_macro_f1,Noisy400_EVE_f1,Noisy400_LOC_f1,Noisy400_ORG_f1,NoisyClean_macro_f1,NoisyClean_EVE_f1,NoisyClean_LOC_f1,NoisyClean_ORG_f1,NormFirst_Noisy400_macro_f1,NormFirst_Noisy400_EVE_f1,NormFirst_Noisy400_LOC_f1,NormFirst_Noisy400_ORG_f1
+IndoLEM,No_Augmentation,42,84.96,81.72,94.68,86.41,64.06,56.52,82.44,49.67,37.44,56.29,82.69,49.17,37.0,56.39,82.31,49.59,37.25
+IndoLEM,No_Augmentation,123,84.21,81.33,94.66,86.51,62.82,56.98,82.26,49.59,39.07,56.66,82.29,49.01,38.68,56.52,82.26,49.35,37.96
+IndoLEM,No_Augmentation,456,84.7,82.15,94.44,86.03,65.99,56.82,82.52,50.08,37.86,56.49,82.55,49.48,37.44,56.27,82.61,49.49,36.71
+IndoLEM,Entity_Specific_v3,42,83.19,80.44,93.15,84.74,63.43,53.02,79.4,48.6,31.07,52.71,79.61,47.99,30.54,53.54,79.4,48.68,32.54
+IndoLEM,Entity_Specific_v3,123,82.99,78.87,94.38,84.89,57.33,54.71,81.44,50.0,32.69,54.43,81.68,49.42,32.2,54.52,81.35,50.48,31.73
+IndoLEM,Entity_Specific_v3,456,83.49,79.85,93.49,85.35,60.73,53.56,80.22,49.26,31.22,53.26,80.43,48.66,30.69,53.89,80.3,49.01,32.35

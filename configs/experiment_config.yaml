@@ -1,0 +1,36 @@
+project: "Entity-Specific Typo Augmentation from Raw Tweets for Robust Indonesian Crisis Named Entity Recognition"
+seeds: [42, 123, 456]
+
+data:
+  split_ratio: [0.80, 0.10, 0.10]
+  noisy_heldout_size: 400
+  noisy_clean_size: 395  # excludes 3 exact overlaps & 2 Malay tweets
+  gazetteer_min_freq: 3
+  min_token_length: 5
+  context_window_k: 2
+  kbbi_lexicon_filter: true
+  dl_max_distance: 2
+
+augmentation:
+  copies_per_sentence: 2
+  entity_corruption_rate: 0.70
+  perturb_non_entity_tokens: false
+  o_token_perturbation_ablation_rate: 0.10
+  sensitivity_rates: [0.30, 0.50, 0.70, 0.90]
+  sensitivity_copies: [1, 2, 3]
+
+training:
+  epochs: 5
+  learning_rate: 3.0e-5
+  batch_size: 16
+  weight_decay: 0.01
+  optimizer: "AdamW"
+  max_len_wordpiece: 128
+  max_len_canine: 256
+
+models:
+  indonlu: "indobenchmark/indobert-base-p1"
+  indolem: "indolem/indobert-base-uncased"
+  indobertweet: "indolem/indobertweet-base-uncased"
+  canine: "google/canine-c"
+  gliner_zeroshot: "urchade/gliner_multi-v2.1"

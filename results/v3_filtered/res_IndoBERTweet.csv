@@ -1,0 +1,7 @@
+backbone,condition,seed,val_macro_f1,Clean_macro_f1,Clean_EVE_f1,Clean_LOC_f1,Clean_ORG_f1,Noisy400_macro_f1,Noisy400_EVE_f1,Noisy400_LOC_f1,Noisy400_ORG_f1,NoisyClean_macro_f1,NoisyClean_EVE_f1,NoisyClean_LOC_f1,NoisyClean_ORG_f1,NormFirst_Noisy400_macro_f1,NormFirst_Noisy400_EVE_f1,NormFirst_Noisy400_LOC_f1,NormFirst_Noisy400_ORG_f1
+IndoBERTweet,No_Augmentation,42,84.71,80.75,93.82,85.81,62.63,54.47,80.18,51.39,31.84,54.11,80.18,50.83,31.31,54.26,80.18,51.06,31.53
+IndoBERTweet,No_Augmentation,123,84.03,82.14,94.15,86.71,65.56,55.4,80.61,51.15,34.45,54.98,80.62,50.33,33.98,55.24,80.61,50.82,34.29
+IndoBERTweet,No_Augmentation,456,84.93,81.59,95.09,85.48,64.19,57.04,80.44,53.62,37.07,56.64,80.44,52.84,36.63,56.84,80.44,53.8,36.27
+IndoBERTweet,Entity_Specific_v3,42,83.24,79.29,94.04,86.01,57.81,53.72,78.41,50.08,32.67,53.42,78.62,49.49,32.16,53.74,78.63,50.08,32.51
+IndoBERTweet,Entity_Specific_v3,123,82.15,80.02,93.95,84.72,61.39,53.29,78.99,49.68,31.22,53.0,79.2,49.1,30.69,53.46,78.99,49.35,32.04
+IndoBERTweet,Entity_Specific_v3,456,83.05,80.94,95.0,83.93,63.89,53.26,79.08,50.99,29.7,52.95,79.3,50.42,29.15,53.2,79.17,50.74,29.7
