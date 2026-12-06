@@ -1,0 +1,7 @@
+condition,seed,val_macro_f1,NonFire_Clean_macro_f1,NonFire_Clean_EVE_f1,NonFire_Clean_LOC_f1,NonFire_Clean_ORG_f1,NonFire_GEM_macro_f1,NonFire_GEM_EVE_f1,NonFire_GEM_LOC_f1,NonFire_GEM_ORG_f1,NonFire_KEB_macro_f1,NonFire_KEB_EVE_f1,NonFire_KEB_LOC_f1,NonFire_KEB_ORG_f1,NonFire_KEC_macro_f1,NonFire_KEC_EVE_f1,NonFire_KEC_LOC_f1,NonFire_KEC_ORG_f1
+EventHeldOut_NoAug,42,84.37,45.0,7.43,73.19,54.38,56.53,18.9,84.02,66.67,37.38,1.52,68.2,42.42,41.32,0.0,63.96,60.0
+EventHeldOut_NoAug,123,84.93,45.74,9.52,74.48,53.21,57.47,23.88,83.59,64.94,37.59,1.52,72.03,39.22,42.97,0.0,62.24,66.67
+EventHeldOut_NoAug,456,85.33,42.72,2.29,73.02,52.86,51.8,3.2,83.08,69.14,36.11,3.01,69.47,35.85,42.18,0.0,61.54,65.0
+EventHeldOut_EntitySpecific_v3,42,82.65,43.28,9.58,70.85,49.41,57.34,24.62,84.48,62.92,34.35,1.49,64.9,36.67,38.04,0.0,57.61,56.52
+EventHeldOut_EntitySpecific_v3,123,84.28,46.8,15.38,70.63,54.39,61.28,36.0,81.98,65.85,36.53,2.96,65.51,41.12,42.58,0.0,61.08,66.67
+EventHeldOut_EntitySpecific_v3,456,82.82,44.53,13.23,68.85,51.5,61.05,30.26,83.0,69.88,34.05,2.99,62.79,36.36,37.34,0.0,57.01,55.0
