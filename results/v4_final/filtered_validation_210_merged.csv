@@ -1,0 +1,211 @@
+entity_type,noisy_word,canonical,error_type,context_snippet,annotator_1_valid,annotator_2_valid,consensus_valid
+EVE,keabakaran,kebakaran,Insertion,ngurah rai jembrana keabakaran jumat dini hari,1,1,1
+EVE,kebakara,kebakaran,Deletion,cepat padamkan api kebakara,1,1,1
+EVE,kebakarabn,kebakaran,Insertion,metro jaya terjadi kebakarabn di jl tambak,1,1,1
+EVE,kathutla,karhutla,QWERTY_Sub,piket siaga kathutla polsek sungai kakap,1,1,1
+EVE,ndang,bandang,Deletion,sing kobong mg ndang iso padam ra,0,0,0
+EVE,kebajaran,kebakaran,QWERTY_Sub,bertugas di waktu kebajaran terjadi,1,1,1
+EVE,tuggal,tunggal,Deletion,lpg mengalami laka tuggal masih dalam penanganan,1,1,1
+EVE,tsnami,tsunami,Deletion,bencana gunung api tsnami dsb bencana alam,1,1,1
+EVE,meruntun,beruntun,Other_Sub,kecelakaan meruntun korban kampung bugis,0,1,0
+EVE,berunt,beruntun,Deletion,indah terjadi kecelakaan berunt,1,1,1
+EVE,kecelaka,kecelakaan,Deletion,tau korban pasien kecelaka see you soon,1,1,1
+EVE,tungkal,tunggal,Other_Sub,kebakaran di kuala tungkal orang dilaporkan meninggal,0,0,0
+EVE,kabakaran,kebakaran,Other_Sub,tersangka dalam peristiwa kabakaran lahan di lapangan,1,1,1
+EVE,bajir,banjir,Deletion,pernah kejadian paling bajir sawah gagal panen,1,1,1
+EVE,gampa,gempa,Other_Sub,penerapan prosedur evakuasi gampa bumi dari perum,1,1,1
+EVE,tektoni,tektonik,Deletion,lombok diguncang gempabumi tektoni berkekuatan episenter terletak,1,1,1
+EVE,tabarakan,tabrakan,Insertion,byak musibah sunami tabarakan beruntun lapindo gempa,1,1,1
+EVE,gempat,gempa,Insertion,mengguncang sekitar maluku gempat magnitudo mengguncang maluku,1,1,1
+EVE,keelakaan,kecelakaan,Deletion,kerja apabila terjadi keelakaan maka dapat dilakukan,1,1,1
+EVE,susukan,susulan,QWERTY_Sub,rumah di desa susukan rusak sedang akibat,0,0,0
+EVE,karhut,karhutla,Deletion,maju mengatasi bencana karhut tidak mudah,1,1,1
+EVE,kebkaran,kebakaran,Deletion,besok nya terjadi kebkaran di riau,1,1,1
+EVE,bakaran,kebakaran,Deletion,waspada bakaran sampah bisa berbahaya,0,0,0
+EVE,kecelkaan,kecelakaan,Deletion,teman ku mengalami kecelkaan ternyata begini rasanya,1,1,1
+EVE,mandang,bandang,Other_Sub,manusia bencana gak mandang negara itu mayoritas,0,0,0
+EVE,susulah,susulan,QWERTY_Sub,dalam satu kebakaran susulah insiden malaysiadateline,1,1,1
+EVE,kecelaan,kecelakaan,Deletion,nabrak trotoar sebuah kecelaan tunggal terjadi di,1,1,1
+EVE,gemba,gempa,Other_Sub,khaththab ketika terjadi gemba bumi dari shafiah,1,1,1
+EVE,kebakan,kebakaran,Deletion,lakukan ketika terjadi kebakan siapa sih yang,1,1,1
+EVE,kecelakaaan,kecelakaan,Elongation,atas risiko risiko kecelakaaan yang terjadi dalam,1,1,1
+EVE,kebakran,kebakaran,Deletion,ada rumah kebakran akibat salah pasang,1,1,1
+EVE,vandang,bandang,QWERTY_Sub,korban bencana banjir vandang di aceh tengah,1,1,1
+EVE,kecelekaan,kecelakaan,Other_Sub,melati jadi korban kecelekaan berulang di jl,1,1,1
+EVE,kebarkaran,kebakaran,Insertion,terjadi kebarkaran di taman kota,1,1,1
+EVE,beruntut,beruntun,Other_Sub,setelah kejadian kesurupan beruntut itu,1,0,0
+EVE,kecelakaam,kecelakaan,QWERTY_Sub,rekenan bpk mengalami kecelakaam di kayu tangi,1,1,1
+EVE,tungga,tunggal,Deletion,pemotor tewas kecelakaan tungga,1,1,1
+EVE,nanjir,banjir,QWERTY_Sub,musibah nanjir melanda sejumlah kelurahan,1,1,1
+EVE,babdang,bandang,QWERTY_Sub,roboh akibat banjir babdang april lalu hingga,1,1,1
+EVE,kebakarang,kebakaran,Insertion,kebakaran sering terjadi kebakarang apalagi di daerah,1,1,1
+EVE,bandana,bandang,Other_Sub,membantu korban banjir bandana sukabumi yang terjadi,1,1,1
+EVE,trabrakan,tabrakan,Insertion,nusabali kecelakaan lakalantas trabrakan tewas,1,1,1
+EVE,gempi,gempa,Other_Sub,gempa terjadi ketika gempi tidur wkwk,0,0,0
+EVE,kebekaran,kebakaran,Other_Sub,warga kebakaran demi kebekaran terus terjadi di,1,1,1
+EVE,karhutlah,karhutla,Insertion,yang rawan terjadi karhutlah,1,1,1
+LOC,landaan,klandasan,Deletion,sekitar dan jarak landaan sampai ke darat,0,0,0
+LOC,klate,klaten,Deletion,air banjir di klate jadi snow bulih,0,1,0
+LOC,tanggerang,tangerang,Elongation,tabrakan mtor di tanggerang mohon,1,1,1
+LOC,tangeran,tangerang,Deletion,kecelakaan di tol tangeran karawaci km arah,1,1,1
+LOC,tarahan,tarakan,Other_Sub,tabrakan di tanjakan tarahan lampung tewas,0,0,0
+LOC,lumbar,sumbar,Other_Sub,ada tulang belakang lumbar patah mata ada,0,0,0
+LOC,pundut,pundu,Insertion,di kg pundut lawatan kali ke,0,0,0
+LOC,manar,manyar,Deletion,jarak km tenggara manar sabah kedlmn km,0,0,0
+LOC,tanjong,tanjung,Other_Sub,jeumerang kec kembang tanjong pidie keduanya terancam,0,1,0
+LOC,marang,parang,Other_Sub,menghadapi banjir daerah marang turut dihadiri konsesi,0,0,0
+LOC,halis,halim,Other_Sub,aspal ajig plus halis di jait sama,0,0,0
+LOC,semangi,semanggi,Deletion,gatot subroto dari semangi ke arah pancoran,1,1,1
+LOC,bangkok,bangko,Insertion,pdhl abis dari bangkok mau nonton wayv,0,0,0
+LOC,watee,wates,QWERTY_Sub,bantuan ke rakyat watee musibah banjir intermi,0,1,0
+LOC,papaua,papua,Insertion,di kota jayapura papaua pasca gempa bumi,1,1,1
+LOC,stubondo,situbondo,Deletion,yang terjadi di stubondo merupakan jenis gempa,1,1,1
+LOC,bahru,barru,Other_Sub,utama di johor bahru dinaiki air atau,0,0,0
+LOC,kamang,karang,Other_Sub,gaduik kec tilatang kamang agam minggu kira,0,0,0
+LOC,kutus,kudus,Other_Sub,vs minyak kutus kutus jadi sekitar sebulan,0,0,0
+LOC,jiang,juang,QWERTY_Sub,kelar misi childish jiang di genshin impact,0,0,0
+LOC,gulon,kulon,Other_Sub,raya magelang jogja gulon kab magelang sewindumerapi,0,1,0
+LOC,akung,agung,Other_Sub,lodaya depan baso akung banjir,0,0,0
+LOC,mbrebes,brebes,Insertion,ke aku udah mbrebes mili di episode,0,0,0
+LOC,gampo,gampong,Deletion,sanak bara jumlah gampo di sumatera barat,0,0,0
+LOC,semaggi,semanggi,Deletion,tol arah slipi semaggi macet parah karena,1,1,1
+LOC,komplen,komplek,Other_Sub,harusnya manajemen mengajukan komplen ke banjir karena,0,0,0
+LOC,menayu,melayu,Other_Sub,penghubung antara desa menayu desa ngrajek,0,0,0
+LOC,oeang,soreang,Deletion,th hari oeang di makassar kemenkeu,0,0,0
+LOC,tggal,tegal,Other_Sub,ibu lina namanya tggal di rusun baru,0,0,0
+LOC,maran,marelan,Deletion,jalan negeri daerah maran,0,0,0
+LOC,subaya,surabaya,Deletion,di jalan raya subaya babat di depan,1,1,1
+LOC,yaris,paris,Other_Sub,polda jabar mobil yaris menghindar ke kiri,0,0,0
+LOC,pangandara,pangandaran,Deletion,ada gempa di pangandara,1,1,1
+LOC,german,jerman,Other_Sub,dahsyat kena di german ye,1,1,1
+LOC,merayu,melayu,Other_Sub,banjir di johor merayu dan merayu sebab,0,0,0
+LOC,cikampe,cikampek,Deletion,di km tol cikampe arah jakarta terdapat,1,1,1
+LOC,manggu,canggu,Other_Sub,di kampung kebon manggu kelurahan sawahgede cianjur,0,0,0
+LOC,ameriko,amerika,Other_Sub,aahh jauh ke ameriko tp ngatasin banjir,1,1,1
+LOC,djogja,jogja,Insertion,imnu ngumpul di djogja dijamin banrjir ilmu,1,1,1
+LOC,tamgerang,tangerang,QWERTY_Sub,jln moh toha tamgerang arah panarub industry,1,1,1
+LOC,bandun,bandung,Deletion,kecelakaan beruntun di bandun,1,1,1
+LOC,gambor,gambir,QWERTY_Sub,yang melewati desa gambor singojuruh akses kendaraan,0,0,0
+LOC,berikat,serikat,Other_Sub,tanggul jebol kawasan berikat pelabuhan tanjung emas,0,0,0
+LOC,kaligae,kaligawe,Deletion,setengah meteran di kaligae juwiring perbataaan pedan,1,1,1
+LOC,rawati,rawajati,Deletion,peduli tak di rawati,0,0,0
+LOC,gelat,selat,Other_Sub,sumbar mau terima gelat dari raja pagaruyung,0,0,0
+LOC,kasel,kalsel,Deletion,ketika banjir di kasel gak ada yang,1,1,1
+LOC,banguwangi,banyuwangi,QWERTY_Sub,banjir bandang di banguwangi,1,1,1
+LOC,marang,karang,QWERTY_Sub,menghadapi banjir daerah marang turut dihadiri konsesi,0,0,0
+LOC,mlysia,malaysia,Deletion,betul ke klau mlysia ada gempa bumi,1,1,1
+LOC,pndok,pondok,Deletion,info lalulintas dari pndok indah ke arah,1,1,1
+LOC,krampung,kampung,Insertion,tadi di daerah krampung setelah acara anniversary,0,0,0
+LOC,mondar,mandar,Other_Sub,akibat dia kebanyakan mondar mandir di jl,0,0,0
+LOC,malaya,malaysia,Deletion,akan berangkat ke malaya besok minggu mengalami,0,1,0
+LOC,prigi,parigi,Deletion,guru di sdn prigi trenggalek yg minggu,0,0,0
+LOC,nangan,nagan,Insertion,amp ge ke nangan jl gubernur suryo,0,0,0
+LOC,ayung,agung,QWERTY_Sub,badung dan tukad ayung di denpasar,0,0,0
+LOC,nahan,nagan,QWERTY_Sub,gk bisa tidur nahan luka di kaki,0,0,0
+LOC,kendan,kendal,Other_Sub,di desa nagreg kendan kec nagreg ke,0,0,0
+LOC,lombom,lombok,QWERTY_Sub,gempa bumi di lombom ntb ke posko,1,1,1
+LOC,mulang,malang,Other_Sub,ka bobotoh nu mulang ka daerah cimahi,0,0,0
+LOC,pontian,pontianak,Deletion,hidup yb zul pontian pun jalan mcm,0,0,0
+LOC,lombang,jombang,Other_Sub,raja daerah pinang lombang bawah kec na,0,0,0
+LOC,brebek,brebes,Other_Sub,kondisi banjir di brebek industri vii jumat,0,1,0
+LOC,kalimant,kalimantan,Deletion,umum wilayah pulau kalimant,1,1,1
+LOC,tapen,tapin,Other_Sub,ini di dasan tapen desa apitaik kecamatan,0,0,0
+LOC,kunjngan,kuningan,QWERTY_Sub,protokoler dr harusnya kunjngan lokasi di tanah,0,0,0
+LOC,lauan,labuan,Deletion,palstic sheeting di lauan jalan sg pusu,0,0,0
+LOC,filiphina,filipina,Insertion,thailand banjir di filiphina demo di singapur,1,1,1
+LOC,sumaba,sumba,Insertion,gempa bumi di sumaba tengah nusa tenggara,1,1,1
+LOC,nabar,jabar,QWERTY_Sub,di desa buah nabar sibolangit deli serdang,0,0,0
+LOC,kulone,kulon,Insertion,kecelakaan cah ning kulone indomaret jln mauni,0,0,0
+LOC,jkrta,jakarta,Deletion,covid di dki jkrta hingga tingkat penyebaran,1,1,1
+LOC,filipine,filipina,Other_Sub,ini di mindanau filipine dan tahuna sulawesi,1,1,1
+LOC,endonesia,indonesia,Other_Sub,kota lainnya di endonesia,1,1,1
+LOC,makasar,makassar,Deletion,akan brkt dari makasar,1,1,1
+LOC,jarakan,tarakan,Other_Sub,terkini jln veteran jarakan kauman banjir tdk,0,0,0
+LOC,pulah,pulau,QWERTY_Sub,palembang di ramaikan pulah banjir paket wisata,0,0,0
+LOC,kaluar,kalbar,Other_Sub,goyang samua anak kaluar dari rumah gempa,0,0,0
+LOC,bilung,bitung,Other_Sub,banjir di ibukota bilung wow hebat kamu,0,0,0
+LOC,cleunyi,cileunyi,Deletion,walini km arah cleunyi kendaraan trailer terbalik,1,1,1
+LOC,tibet,tebet,Other_Sub,wilayah autonomi tibet china dilanda tiga,0,0,0
+LOC,jampang,mampang,QWERTY_Sub,di jalan cikembar jampang tengah sukabumi beritasukabumi,0,0,0
+LOC,inggeris,inggris,Insertion,yg datang dari inggeris utk menjadi relawan,1,1,1
+LOC,kepulauam,kepulauan,QWERTY_Sub,rs trdekat di kepulauam kuril rusia timur,1,1,1
+LOC,pembang,palembang,Deletion,masy atas dampak pembang jln tol solo,0,0,0
+LOC,berangin,merangin,Other_Sub,kecelakaan di rantau berangin mobil pra terguling,0,0,0
+LOC,srengreng,srengseng,Other_Sub,zn di tl srengreng jl raya pos,1,1,1
+LOC,maang,mampang,Deletion,banjir di kampung maang penampang kita usaha,0,0,0
+LOC,sugut,sumut,Other_Sub,di area kampung sugut untuk membawa bantuan,0,0,0
+LOC,padangan,pademangan,Deletion,setelah kecelakaan di padangan,0,0,0
+LOC,matatam,mataram,QWERTY_Sub,berkekuatan guncang wilayah matatam dan lombok pagi,1,1,1
+LOC,semenep,sumenep,Other_Sub,rusak di kabupaten semenep prayforsitubondo prayforsumenep gempabumi,1,1,1
+LOC,tapan,tapin,Other_Sub,tiga desa di tapan belum surut,0,0,0
+LOC,terikat,serikat,Other_Sub,mengenali mayat jika terikat di kursinya,0,0,0
+LOC,makmue,makmur,QWERTY_Sub,earthquake utc suka makmue indonesia km felt,0,1,0
+LOC,makmun,makmur,Other_Sub,nanas menuju tomang makmun elshintaedisipagi,0,0,0
+LOC,singapure,singapur,Insertion,ngurusin banjir di singapure,1,1,1
+LOC,ciracap,cilacap,Other_Sub,bumi earthquake utc ciracap indonesia km km,0,0,0
+LOC,lukuh,dukuh,Other_Sub,turunkan adzab di lukuh lantakkan israel pasukan,0,0,0
+ORG,pemprof,pemprov,QWERTY_Sub,tanah viktif oleh pemprof dki ttg lahan,1,1,1
+ORG,mentri,menteri,Deletion,raja terkejut para mentri terkejut tim sar,1,1,1
+ORG,lazis,lazisnu,Deletion,doanya ambulans tim lazis wahdah kecelakaan di,0,0,0
+ORG,pertamini,pertamina,Other_Sub,oleh pihak pengecer pertamini mohon dievaluasi kembali,0,0,0
+ORG,geofiska,geofisika,Deletion,bumi kepala stasiun geofiska kendari sensor bmkg,1,1,1
+ORG,universiti,university,Other_Sub,dari kecuaian pihak universiti dalam membetulkan peralatan,0,1,0
+ORG,ketum,ketua,Other_Sub,dikawal langsung oleh ketum pc imm kota,0,0,0
+ORG,ibencana,bencana,Insertion,bencanaalam gempabumi sosialisasiantisipas ibencana bnpb,1,1,1
+ORG,koramill,koramil,Elongation,babinsa koramill adimulyo kodim kebumen,1,1,1
+ORG,penaggulangan,penanggulangan,Deletion,tingkatkan penjagaan dinas penaggulangan dan bencana kebakaran,1,1,1
+ORG,dinsa,dinas,Transposition,sarang tawon oleh dinsa pemadam kebakaran depok,1,1,1
+ORG,geofisila,geofisika,QWERTY_Sub,meteorologi klimatologi dan geofisila bmkg memastikan alat,1,1,1
+ORG,pemdam,pemadam,Deletion,based milik dinas pemdam kebakaran kabupaten garut,1,1,1
+ORG,becana,bencana,Deletion,hari kesiap siagaan becana polsek denpasar barat,1,1,1
+ORG,pmdam,pemadam,Deletion,basarnas bnpb pmdam kebakaran dijadikan satu,1,1,1
+ORG,pemeritah,pemerintah,Deletion,saat ini pihak pemeritah belum mengetahui kerugian,1,1,1
+ORG,kaposlek,kapolsek,Transposition,kaposlek panji polres situbondo,1,1,1
+ORG,gubenur,gubernur,Deletion,ijen bondowoso oleh gubenur jawa timur ibu,1,1,1
+ORG,bahbinkamtibmas,bhabinkamtibmas,Transposition,bahbinkamtibmas polsek tempilang sosialisasi,1,1,1
+ORG,kementrian,kementerian,Deletion,bumi ntb bersama kementrian bnpb bupati walikota,1,1,1
+ORG,baguna,bagana,Other_Sub,siap dikirim oleh baguna pdi perjuangan hari,0,0,0
+ORG,kebakaraan,kebakaran,Elongation,kasih tim pemadam kebakaraan dalam waktu menit,1,1,1
+ORG,anggita,anggota,QWERTY_Sub,laku oleh karena anggita baru saja selesai,0,0,0
+ORG,kepolisisan,kepolisian,Insertion,presiden wakil presiden kepolisisan tni atau pemadam,1,1,1
+ORG,pemadan,pemadam,QWERTY_Sub,kunjungan ke dinas pemadan kebakaran kota jogja,1,1,1
+ORG,angota,anggota,Deletion,pernahkah fpi mengeryok angota polri fpi sibuk,1,1,1
+ORG,gulkarmar,gulkarmat,QWERTY_Sub,pusat humas dinas gulkarmar dki jakarta mulat,1,1,1
+ORG,disos,dinsos,Deletion,perintahkan bpbd dan disos bantu korban kebakaran,1,1,1
+ORG,bakaran,kebakaran,Deletion,kebakaran diakibatkan oleh bakaran sampah yang merambat,0,0,0
+ORG,pemadama,pemadam,Insertion,pemadaman oleh dinas pemadama kebakaran elshintaedisipagi,1,1,1
+ORG,ramil,koramil,Deletion,anggota ramil ampel polsek ampel,1,1,1
+ORG,pelda,polda,Other_Sub,anggota koramil rembang pelda ayono dan sertu,0,0,0
+ORG,pemadak,pemadam,QWERTY_Sub,dapur dengan tim pemadak kebakaran menerjunkan unit,1,1,1
+ORG,nanggulangan,penanggulangan,Deletion,sungai gamping bendung nanggulangan warga tni smoga,0,0,0
+ORG,pemadamn,pemadam,Insertion,unit damkar situasi pemadamn selesai pukul wib,0,1,0
+ORG,kebakara,kebakaran,Deletion,suku dinas penanggulangan kebakara dan penyelamatan kota,1,1,1
+ORG,poldes,polres,QWERTY_Sub,sar mta sar poldes mdmc puskesmas plupuh,1,1,1
+ORG,bencanan,bencana,Insertion,antisipasi bencanan kebakaran satpol pp,0,1,0
+ORG,meteoroligi,meteorologi,QWERTY_Sub,langsung oleh badan meteoroligi klimatologi dan geofisika,1,1,1
+ORG,tgana,tagana,Deletion,dishub satpol pp tgana polsek koramil,1,1,1
+ORG,minas,dinas,Other_Sub,koramil minas pantau titik api,0,0,0
+ORG,pejuangan,perjuangan,Deletion,live pejuangan menebarkan petugas pemadam,0,0,0
+ORG,kebakarana,kebakaran,Insertion,berita nusabali damkar kebakarana bpbdbadung jadwalpenerbangan penerbangandomestik,0,1,0
+ORG,kepolosian,kepolisian,QWERTY_Sub,dan juga pihak kepolosian pmi dsbnya untuk,1,1,1
+ORG,perjuangkan,perjuangan,Insertion,yg dahulu di perjuangkan oleh kakek sang,0,0,0
+ORG,pemadsm,pemadam,QWERTY_Sub,dalam lenanganan dinas pemadsm kebakaran info dari,1,1,1
+ORG,lazis,lazismu,Deletion,doanya ambulans tim lazis wahdah kecelakaan di,0,0,0
+ORG,parti,partai,Deletion,musnah oleh itu parti sosialis malaysia telah,0,0,0
+ORG,poksek,polsek,QWERTY_Sub,anggota poksek jatiroto polres lumajang,1,1,1
+ORG,lpartai,partai,Insertion,ada anggota dari lpartai demokrat kebakaran jenggot,1,1,1
+ORG,dissos,dinsos,Other_Sub,bersama mpi pmi dissos dan bpbd marlis,1,1,1
+ORG,korami,koramil,Deletion,satpol pp polsek korami dishub situasi pemadaman,1,1,1
+ORG,pembadam,pemadam,Insertion,pasar minggu petugas pembadam kebakaran kota bengkulu,1,1,1
+ORG,penyelematan,penyelamatan,Other_Sub,petugas penyelematan dari pmi kota,1,1,1
+ORG,yayan,yayasan,Deletion,yayan pening kepala menengok,0,0,0
+ORG,kebakaan,kebakaran,Deletion,ini seluruh pemadam kebakaan tim sar tentara,1,1,1
+ORG,babinkamtibmas,bhabinkamtibmas,Deletion,kunduran beserta bpbd babinkamtibmas babinsa pmi perangkat,1,1,1
+ORG,merintah,pemerintah,Deletion,bisa satpol pp merintah damkar boleh baca,0,0,0
+ORG,bhabainkamtibmas,bhabinkamtibmas,Insertion,bhabainkamtibmas polsek kumai aipda,1,1,1
+ORG,andik,andika,Deletion,disampaikan oleh bpk andik orbaniyanto sbg pmbina,0,0,0
+ORG,penanggulanan,penanggulangan,Deletion,kepala badan penanggulanan bencana daerah bpbd,1,1,1
+ORG,kekaran,kebakaran,Deletion,bahwa petugas pemadam kekaran hutan itu lain,1,1,1
+ORG,praka,pramuka,Deletion,babinsa koramil aesesa praka rahmayadi melaksanakan kegiatan,0,0,0
+ORG,damakar,damkar,Insertion,gudang bulog penanganan damakar pln pmi agd,1,1,1
+ORG,kevbakaran,kebakaran,Insertion,ini petugas pemadam kevbakaran linmas pmi menuju,1,1,1
