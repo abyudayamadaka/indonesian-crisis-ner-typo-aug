@@ -1,0 +1,6 @@
+condition,seed,epochs,total_steps,Clean,Noisy400,NoisyClean
+NoAug_15ep_StepMat,42,15,3120,82.08,56.74,56.53
+NoAug_15ep_StepMat,123,15,3120,81.95,55.62,55.34
+NoAug_15ep_StepMat,456,15,3120,80.2,56.2,56.07
+NoAug_15ep_StepMat,789,15,3120,81.98,55.46,55.23
+NoAug_15ep_StepMat,1024,15,3120,81.64,55.6,55.38

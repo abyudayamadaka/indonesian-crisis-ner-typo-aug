@@ -1,0 +1,6 @@
+lr,condition,seed,Clean,Noisy400,NoisyClean
+5e-05,NoAug,42,76.31,54.03,53.91
+5e-05,NoAug,123,77.37,52.04,51.77
+5e-05,NoAug,456,75.14,48.02,47.95
+5e-05,EntitySpecific_k2,42,76.21,50.84,50.56
+5e-05,EntitySpecific_k2,123,76.5,50.28,50.33

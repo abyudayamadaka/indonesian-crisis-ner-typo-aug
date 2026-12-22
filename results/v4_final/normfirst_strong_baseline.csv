@@ -1,0 +1,7 @@
+condition,seed,Noisy400_Raw,NormFirst_Salsabila,NormFirst_KBBI_Edit1
+NoAug,42,57.79,57.73,57.73
+NoAug,123,55.74,55.93,55.79
+NoAug,456,55.55,56.04,55.51
+EntitySpecific_k2,42,54.16,52.9,54.0
+EntitySpecific_k2,123,54.38,54.42,54.74
+EntitySpecific_k2,456,53.43,53.04,54.13

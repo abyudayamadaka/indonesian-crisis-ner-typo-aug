@@ -1,0 +1,5 @@
+split,split_tweets,pool_tweets_scanned,split_matched_in_pool_jaccard_080,pct_split_matched,pool_rows_similar_to_split
+train,3320,269213,2752,82.89,4354
+val,416,269213,345,82.93,430
+test_clean,414,269213,346,83.57,430
+Noisy_400,400,269213,35,8.75,243

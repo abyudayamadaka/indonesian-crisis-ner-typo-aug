@@ -1,0 +1,6 @@
+condition,seed,epochs,total_steps,Clean,Noisy400,NoisyClean
+NoAug_5ep,42,5,1040,80.94,57.79,57.69
+NoAug_5ep,123,5,1040,81.42,55.74,55.55
+NoAug_5ep,456,5,1040,80.99,55.55,55.27
+NoAug_5ep,789,5,1040,81.84,54.56,54.35
+NoAug_5ep,1024,5,1040,80.73,55.22,54.99

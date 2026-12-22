@@ -1,0 +1,4 @@
+lr,condition,seed,Clean,Noisy400,NoisyClean
+5e-05,EntitySpecific_k2,456,78.15,50.53,50.23
+0.0001,EntitySpecific_k2,456,76.09,51.29,50.96
+0.0002,EntitySpecific_k2,456,75.28,48.06,47.85

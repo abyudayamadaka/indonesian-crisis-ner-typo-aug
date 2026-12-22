@@ -1,0 +1,6 @@
+condition,seed,epochs,total_steps,Clean,Noisy400,NoisyClean
+EntitySpecific_k2,42,5,3115,79.69,54.16,53.87
+EntitySpecific_k2,123,5,3115,80.71,54.38,54.1
+EntitySpecific_k2,456,5,3115,79.12,53.43,53.13
+EntitySpecific_k2,789,5,3115,80.91,53.74,53.56
+EntitySpecific_k2,1024,5,3115,80.43,55.41,55.14
