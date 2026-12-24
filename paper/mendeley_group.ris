@@ -1,0 +1,497 @@
+TY  - JOUR
+AU  - M. N. Alzamzami N. Z. Dina, A A Firdaus Y A Sari
+AU  - Bachri, S
+DO  - 10.20473/jisebi.12.3.824-840
+IS  - 3
+PY  - 2026
+SP  - 824
+EP  - 840
+TI  - Multiclass classification and spatial clustering of disaster tweets for humanitarian awareness
+T2  - J. Inf. Syst. Eng. Bus. Intell.
+VL  - 12
+ER  -
+TY  - JOUR
+AU  - A. D. P. Ariyanto D. Purwitasari, B Amaliah C Fatichah M G Taqiuddin
+AU  - Haikal
+DO  - 10.1016/j.dib.2025.111688
+PY  - 2025
+SP  - 111688
+EP  - 111688
+TI  - Annotated data for semantic role labeling of crisis events in Indonesian Tweets
+T2  - Data in Brief
+VL  - 61
+ER  -
+TY  - JOUR
+AU  - Girsang, A S
+AU  - Noveta, B K
+DO  - 10.1108/IJICC-09-2023-0251
+IS  - 2
+PY  - 2024
+SP  - 395
+EP  - 414
+TI  - Six classes named entity recognition for mapping location of Indonesia natural disasters from twitter data
+T2  - Int. J. Intell. Comput. Cybern.
+VL  - 17
+ER  -
+TY  - JOUR
+AU  - W. L. Seow I. Chaturvedi, A Hogarth R Mao
+AU  - Cambria, E
+DO  - 10.1007/s10462-025-11321-8
+IS  - 10
+PY  - 2025
+SP  - 315
+EP  - 315
+TI  - A review of named entity recognition: from learning methods to modelling paradigms and tasks
+T2  - Artif. Intell. Rev.
+VL  - 58
+ER  -
+TY  - CONF
+AU  - et al., B Wilie
+DO  - 10.18653/v1/2020.aacl-main.85
+PY  - 2020
+SP  - 843
+EP  - 857
+TI  - IndoNLU: Benchmark and resources for evaluating Indonesian natural language understanding
+T2  - Proc. AACL-IJCNLP
+ER  -
+TY  - CONF
+AU  - F. Koto A. Rahimi, J H Lau
+AU  - Baldwin, T
+DO  - 10.18653/v1/2020.coling-main.66
+PY  - 2020
+SP  - 757
+EP  - 770
+TI  - IndoLEM and IndoBERT: A benchmark dataset and pre-trained language model for Indonesian NLP
+T2  - Proc. COLING
+ER  -
+TY  - CONF
+AU  - Koto, Fajri
+AU  - Lau, Jey Han
+AU  - Baldwin, Timothy
+CY  - Stroudsburg, PA, USA
+DO  - 10.18653/v1/2021.emnlp-main.833
+PB  - Association for Computational Linguistics
+PY  - 2021
+SP  - 10660
+EP  - 10668
+TI  - IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization
+T2  - Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing
+UR  - https://aclanthology.org/2021.emnlp-main.833
+ER  -
+TY  - JOUR
+AU  - Sperduti, G
+AU  - Moreo, A
+DO  - 10.1017/nlp.2026.10020
+IS  - 2
+PY  - 2026
+SP  - 113
+EP  - 159
+TI  - Misspellings in natural language processing: A survey of recent literature
+T2  - Natural Language Processing
+VL  - 32
+ER  -
+TY  - JOUR
+AU  - T. Kojima Y. Matsuo
+AU  - Iwasawa, Y
+DO  - 10.1162/tacl.a.21
+PY  - 2025
+SP  - 831
+EP  - 847
+TI  - Continual pre-training on character-level noisy texts makes decoder-based language models robust few-shot learners
+T2  - Trans. Assoc. Comput. Linguist.
+VL  - 13
+ER  -
+TY  - JOUR
+AU  - et al., A V N M Hemateja
+DO  - 10.1007/s10772-023-10055-8
+IS  - 4
+PY  - 2023
+SP  - 869
+EP  - 878
+TI  - Novel data augmentation for named entity recognition
+T2  - Int. J. Speech Technol.
+VL  - 26
+ER  -
+TY  - JOUR
+AU  - Y. Huang Y. Gao
+AU  - Ren, C
+DO  - 10.1016/j.neucom.2025.130856
+PY  - 2025
+SP  - 130856
+EP  - 130856
+TI  - A survey of data augmentation in named entity recognition
+T2  - Neurocomputing
+VL  - 651
+ER  -
+TY  - JOUR
+AU  - Liu, W
+AU  - Cui, X
+DO  - 10.3390/app13095360
+IS  - 9
+PY  - 2023
+SP  - 5360
+EP  - 5360
+TI  - Improving named entity recognition for social media with data augmentation
+T2  - Appl. Sci.
+VL  - 13
+ER  -
+TY  - JOUR
+AU  - Y. Chai H. Xie
+AU  - Qin, J S
+DO  - 10.1007/s10462-025-11405-5
+IS  - 1
+PY  - 2025
+SP  - 35
+EP  - 35
+TI  - Text data augmentation for large language models: a comprehensive survey of methods, challenges, and opportunities
+T2  - Artif. Intell. Rev.
+VL  - 59
+ER  -
+TY  - CONF
+AU  - M. Namysl S. Behnke
+AU  - Köhler, J
+DO  - 10.18653/v1/2021.findings-acl.27
+PY  - 2021
+SP  - 314
+EP  - 329
+TI  - Empirical error modeling improves robustness of noisy neural sequence labeling
+T2  - Findings ACL-IJCNLP
+ER  -
+TY  - JOUR
+AU  - M. Fuadi A. D. Wibawa
+AU  - Sumpeno, S
+DO  - 10.48084/etasr.18482
+IS  - 3
+PY  - 2026
+SP  - 36225
+EP  - 36232
+TI  - Robust and efficient Indonesian span-based named entity recognition via compact GLiNER: Towards enhanced retrieval-augmented generation
+T2  - Eng. Technol. Appl. Sci. Res.
+VL  - 16
+ER  -
+TY  - JOUR
+AU  - D. Ignasius I. N. Dewi, M B C Norman
+AU  - Sani, R R
+DO  - 10.30871/jaic.v9i6.11574
+IS  - 6
+PY  - 2025
+SP  - 2974
+EP  - 2985
+TI  - Medical named entity recognition from Indonesian health-news using BiLSTM-CRF with static and contextual embeddings
+T2  - J. Appl. Inform. Comput. (JAIC)
+VL  - 9
+ER  -
+TY  - JOUR
+AU  - N. U. Muchtar D. Arifianto
+AU  - Umilasari, R
+DO  - 10.33752/discovery.v10i2.10133
+IS  - 2
+PY  - 2025
+SP  - 180
+EP  - 199
+TI  - Performance analysis of transformers for named entity recognition (NER) using IndoBERT on Indonesian political video transcripts
+T2  - Discovery: J. Ilmu Pengetahuan
+VL  - 10
+ER  -
+TY  - JOUR
+AU  - M. Hasnawi W. Astuti, A Puspitasari N Kurniati
+AU  - Indra, D
+DO  - 10.52436/1.jutif.2026.7.4.5215
+IS  - 4
+PY  - 2026
+SP  - 3302
+EP  - 3316
+TI  - IndoBERT-based named entity recognition using transformer model for Indonesian waste bank data processing
+T2  - J. Tek. Inform. (JUTIF)
+VL  - 7
+ER  -
+TY  - JOUR
+AU  - G. M. Ilham R. Santoso, S Lestari
+AU  - Rosyani, P
+IS  - 2
+PY  - 2025
+SP  - 252
+EP  - 257
+TI  - Implementation of named entity recognition on Indonesian social media text using BiLSTM-CRF
+T2  - J. AI dan SPK
+UR  - https://jurnalmahasiswa.com/index.php/aidanspk/article/view/3290
+VL  - 3
+ER  -
+TY  - CONF
+AU  - et al., N A Salsabila
+DO  - 10.1109/IALP.2018.8629151
+PY  - 2018
+SP  - 235
+EP  - 240
+TI  - Colloquial Indonesian lexicon
+T2  - Proc. Int. Conf. Asian Lang. Process. (IALP)
+ER  -
+TY  - JOUR
+AU  - J. H. Clark D. Garrette, I Turc
+AU  - Wieting, J
+DO  - 10.1162/tacl_a_00448
+PY  - 2022
+SP  - 73
+EP  - 91
+TI  - CANINE: Pre-training an efficient tokenization-free encoder for language representation
+T2  - Trans. Assoc. Comput. Linguist.
+VL  - 10
+ER  -
+TY  - CONF
+AU  - U. Zaratiana N. Tomeh, P Holat
+AU  - Charnois, T
+DO  - 10.18653/v1/2024.naacl-long.300
+PY  - 2024
+SP  - 5364
+EP  - 5376
+TI  - GLiNER: Generalist model for named entity recognition using bidirectional transformer
+T2  - Proc. NAACL
+ER  -
+TY  - JOUR
+AU  - Lubis, A R
+AU  - Nasution, M K M
+PY  - 2023
+TI  - Twitter data analysis and text normalization in collecting standard word
+T2  - J. Appl. Eng. Technol. Sci. (JAETS)
+UR  - https://journal.yrpipku.com/index.php/jaets/article/view/1991
+ER  -
+TY  - JOUR
+AU  - Budianoor, R
+AU  - Saputro, S W
+DO  - 10.62411/jcta.15980
+PY  - 2026
+TI  - Quantifying the impact of text preprocessing on IndoBERT fine-tuning performance
+T2  - JCTA
+ER  -
+TY  - JOUR
+AU  - Z. Hu W. Hou
+AU  - Liu, X
+DO  - 10.1007/s00521-024-09646-6
+IS  - 16
+PY  - 2024
+SP  - 8995
+EP  - 9022
+TI  - Deep learning for named entity recognition: a survey
+T2  - Neural Comput. Appl.
+VL  - 36
+ER  -
+TY  - JOUR
+AU  - R. Suwaileh T. Elsayed
+AU  - Imran, M
+DO  - 10.1016/j.ipm.2023.103340
+IS  - 3
+PY  - 2023
+SP  - 103340
+EP  - 103340
+TI  - IDRISI-RE: A generalizable dataset with benchmarks for location mention recognition on disaster tweets
+T2  - Inf. Process. Manag.
+VL  - 60
+ER  -
+TY  - JOUR
+AU  - Budi, I
+AU  - Suryono, R R
+DO  - 10.11591/eei.v12i2.4529
+IS  - 2
+PY  - 2023
+SP  - 969
+EP  - 978
+TI  - Application of named entity recognition method for Indonesian datasets: a review
+T2  - Bull. Electr. Eng. Inform.
+VL  - 12
+ER  -
+TY  - JOUR
+AU  - et al., Y Li
+DO  - 10.1038/s41598-024-78948-5
+PY  - 2024
+SP  - 28216
+EP  - 28216
+TI  - A method for named entity recognition in social media texts with syntactically enhanced multiscale feature fusion (SEMFF-NER)
+T2  - Sci. Rep.
+VL  - 14
+ER  -
+TY  - JOUR
+AU  - Z. Wang H. Chen, G Xu
+AU  - Ren, M
+DO  - 10.1016/j.ipm.2024.104054
+IS  - 3
+PY  - 2025
+SP  - 104054
+EP  - 104054
+TI  - A novel large-language-model-driven framework for named entity recognition
+T2  - Inf. Process. Manag.
+VL  - 62
+ER  -
+TY  - JOUR
+AU  - X. Guo F. Yu, J Liu
+AU  - Lu, W
+DO  - 10.1108/EL-10-2025-0425
+IS  - 4
+PY  - 2026
+SP  - 793
+EP  - 819
+TI  - Make context easier: enhancing fine-tuned NER models via LLM-based text rewriting
+T2  - Electron. Libr.
+VL  - 44
+ER  -
+TY  - JOUR
+AU  - et al., F Ye
+DO  - 10.3390/info14050262
+IS  - 5
+PY  - 2023
+SP  - 262
+EP  - 262
+TI  - Decomposed two-stage prompt learning for few-shot named entity recognition
+T2  - Information
+VL  - 14
+ER  -
+TY  - JOUR
+AU  - Y. Zhang W. Chen
+AU  - Ma, L
+DO  - 10.3390/app152111819
+IS  - 21
+PY  - 2025
+SP  - 11819
+EP  - 11819
+TI  - Contrastive learning with Gaussian embeddings and self-attention for few-shot named entity recognition
+T2  - Appl. Sci.
+VL  - 15
+ER  -
+TY  - JOUR
+AU  - H. Hwang Y. Jung, C Lee
+AU  - Go, W
+DO  - 10.3390/app15158255
+IS  - 15
+PY  - 2025
+SP  - 8255
+EP  - 8255
+TI  - A nested named entity recognition model robust in few-shot learning environments using label description information
+T2  - Appl. Sci.
+VL  - 15
+ER  -
+TY  - JOUR
+AU  - et al., G F Shidik
+DO  - 10.1016/j.joitmc.2024.100358
+IS  - 3
+PY  - 2024
+SP  - 100358
+EP  - 100358
+TI  - Indonesian disaster named entity recognition from multi source information using bidirectional LSTM (BiLSTM)
+T2  - J. Open Innov. Technol. Mark. Complex.
+VL  - 10
+ER  -
+TY  - JOUR
+AU  - Z. Zainuddin Mudassir
+AU  - Tahir, Z
+DO  - 10.62527/joiv.9.3.2902
+IS  - 3
+PY  - 2025
+SP  - 964
+EP  - 973
+TI  - Entity extraction in Indonesian online news using named entity recognition (NER) with hybrid method Transformer, Word2Vec, Attention and Bi-LSTM
+T2  - JOIV: Int. J. Inform. Vis.
+VL  - 9
+ER  -
+TY  - JOUR
+AU  - D. Cao N. Béchet, P.-F. Marteau
+AU  - Ahmia, O
+DO  - 10.1016/j.datak.2024.102403
+PY  - 2025
+SP  - 102403
+EP  - 102403
+TI  - Textual data augmentation using generative approaches - Impact on named entity recognition tasks
+T2  - Data Knowl. Eng.
+VL  - 156
+ER  -
+TY  - JOUR
+AU  - F. Ullah A. Gelbukh, M T Zamir E M F Riverón
+AU  - Sidorov, G
+DO  - 10.3390/computers13100258
+IS  - 10
+PY  - 2024
+SP  - 258
+EP  - 258
+TI  - Enhancement of named entity recognition in low-resource languages with data augmentation and BERT models: A case study on Urdu
+T2  - Computers
+VL  - 13
+ER  -
+TY  - JOUR
+AU  - E. Yulianti N. Bhary, J Abdurrohman F W Dwitilas E Q Nuranti
+AU  - Husin, H S
+DO  - 10.11591/ijece.v14i5.pp5489-5501
+IS  - 5
+PY  - 2024
+SP  - 5489
+EP  - 5501
+TI  - Named entity recognition on Indonesian legal documents: a dataset and study using transformer-based models
+T2  - Int. J. Electr. Comput. Eng. (IJECE)
+VL  - 14
+ER  -
+TY  - JOUR
+AU  - Y. Yanfi R. Setiawan, H Soeparno
+AU  - Budiharto, W
+DO  - 10.1109/ACCESS.2023.3307712
+PY  - 2023
+SP  - 93227
+EP  - 93237
+TI  - SPECIL: Spell error corpus for the Indonesian language
+T2  - IEEE Access
+VL  - 11
+ER  -
+TY  - JOUR
+AU  - B. S. Lancheros G. Corpas Pastor
+AU  - Mitkov, R
+DO  - 10.1007/s10579-024-09738-8
+PY  - 2025
+SP  - 665
+EP  - 684
+TI  - Data augmentation and transfer learning for cross-lingual named entity recognition in the biomedical domain
+T2  - Lang. Resour. Eval.
+VL  - 59
+ER  -
+TY  - JOUR
+AU  - S. O. Khairunnisa Z. Chen
+AU  - Komachi, M
+DO  - 10.1145/3592854
+IS  - 6
+PY  - 2023
+SP  - 1
+EP  - 21
+TI  - Dataset enhancement and multilingual transfer for named entity recognition in the Indonesian language
+T2  - ACM Trans. Asian Low-Resour. Lang. Inf. Process.
+VL  - 22
+ER  -
+TY  - JOUR
+AU  - Istiqomah, N
+AU  - Novika, F
+DO  - 10.55537/cosie.v4i3.1173
+IS  - 3
+PY  - 2025
+SP  - 158
+EP  - 174
+TI  - Comparative performance of IndoBERT and IndoLEM baseline models for post-disaster health information extraction from Indonesian online news
+T2  - J. Comput. Sci. Inform. Eng. (CoSIE)
+VL  - 4
+ER  -
+TY  - JOUR
+AU  - et al., F Firdausillah
+DO  - 10.52436/1.jutif.2025.6.5.4935
+IS  - 5
+PY  - 2025
+SP  - 3323
+EP  - 3335
+TI  - Comparison of IndoNanoT5 and IndoGPT for advancing Indonesian text formalization in low-resource settings
+T2  - J. Tek. Inform. (JUTIF)
+VL  - 6
+ER  -
+TY  - JOUR
+AU  - W. Sun S. Liu, Y Liu L Kong
+AU  - Jian, Z
+DO  - 10.3390/app13063993
+IS  - 6
+PY  - 2023
+SP  - 3993
+EP  - 3993
+TI  - Named entity recognition networks based on syntactically constrained attention
+T2  - Appl. Sci.
+VL  - 13
+ER  -
